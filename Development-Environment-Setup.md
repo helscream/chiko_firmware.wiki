@@ -62,8 +62,11 @@ Click the icon to access PlatformIO features like project management, library in
 * If all goes well and you see a `SUCCESS` message
 * You are now ready to start developing with chiko_firmware!
 
-
+**Screenshot:** Select project environment.
 <img height="500" alt="Screenshot 2025-08-26 204004" src="https://github.com/user-attachments/assets/81ec8740-c01b-4f61-837d-69e896567943" />
 
+**Screenshot: **Build Firmware.
 <img  height="500" alt="Screenshot 2025-08-26 204519" src="https://github.com/user-attachments/assets/7847d90f-185c-4479-8cdb-da341e796ead" />
+
+**Screenshot: **Successful Compilation of xBoxController Example.
 <img height="500" alt="Screenshot 2025-08-26 205344" src="https://github.com/user-attachments/assets/9ea6c0e6-9b7f-4205-9219-81da0c5f6960" />
