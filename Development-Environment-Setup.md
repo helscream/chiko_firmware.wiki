@@ -50,7 +50,7 @@ Click the icon to access PlatformIO features like project management, library in
 # 5. Next Steps
 Clone the chiko_firmware repository 
 * Open the Command Palette (Ctrl+Shift+P or F1).
-* Type Git: Clone and select it.
+* Type `Git: Clone` and select it.
 * When prompted, paste the repository URL:
 `https://github.com/helscream/chiko_firmware.git`
 * Choose a folder on your computer where you want to save the project.
