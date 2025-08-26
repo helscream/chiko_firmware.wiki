@@ -1,4 +1,4 @@
-![alt](url)This page provides a step-by-step guide to setting up your development environment for working with the chiko_firmware project. It covers installing Visual Studio Code (VS Code), an overview of its key features, and instructions for installing the PlatformIO extension.
+This page provides a step-by-step guide to setting up your development environment for working with the chiko_firmware project. It covers installing Visual Studio Code (VS Code), an overview of its key features, and instructions for installing the PlatformIO extension.
 
 # 1. Install Visual Studio Code
 Visual Studio Code (VS Code) is a free, powerful code editor available on Windows, macOS, and Linux.
@@ -49,8 +49,13 @@ If you see an error, try restarting VS Code.
 
 
 # 5. Next Steps
-Clone the chiko_firmware repository or open your project folder in VS Code.
-Use PlatformIO's project tasks to build, upload, and monitor your firmware.
-If you encounter any issues, check the [PlatformIO Documentation](https://docs.platformio.org/) or ask for help in the project's discussions.
+Clone the chiko_firmware repository 
+* Open the Command Palette (Ctrl+Shift+P or F1).
+* Type Git: Clone and select it.
+* When prompted, paste the repository URL:
+`https://github.com/helscream/chiko_firmware.git`
+* Choose a folder on your computer where you want to save the project.
+* Wait for VS Code to finish cloning. When prompted, open the cloned repository.
+* Click on the PlatformIO icon to open its dashboard.
 
 You are now ready to start developing with chiko_firmware!
