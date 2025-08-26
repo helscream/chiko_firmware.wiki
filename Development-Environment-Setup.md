@@ -14,7 +14,7 @@ Visual Studio Code (VS Code) is a free, powerful code editor available on Window
 During installation, you may be given the option to add VS Code to your system PATH; this is recommended.
 You can also choose to associate VS Code with supported file types.
 
-# 2. Explore Key Features of VS Code
+# 2. Introduction of VS Code
 Before moving on, here are some important features of VS Code that will help you during development:
 
 
