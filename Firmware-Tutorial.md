@@ -29,33 +29,33 @@ Below is the full sketch with inline comments explaining each section:
 #include <Arduino.h>            // Core Arduino functions
 #include <esp_chip_info.h>      // ESP32 chip information structure and function
 
-`// The setup() function runs once at startup. It initializes serial communication`
-`// and prints detailed information about the ESP32 chip and environment.`
-`void setup() {`
-  `// Initialize serial communication at 115200 baud rate for debugging output`
-  `Serial.begin(115200);`
-  `Serial.println("Hello Chiko"); // Greeting message`
-  `delay(1000); // Wait for serial monitor to connect`
+// The setup() function runs once at startup. It initializes serial communication
+// and prints detailed information about the ESP32 chip and environment.
+void setup() {
+  // Initialize serial communication at 115200 baud rate for debugging output
+  Serial.begin(115200);
+  Serial.println("Hello Chiko"); // Greeting message
+  delay(1000); // Wait for serial monitor to connect
 
-  `// Structure to hold chip information`
-  `esp_chip_info_t chip_info;`
-  `esp_chip_info(&chip_info); // Populate chip_info with current chip data`
+  // Structure to hold chip information
+  esp_chip_info_t chip_info;
+  esp_chip_info(&chip_info); // Populate chip_info with current chip data
 
-  `// Print basic chip features: core count, WiFi, Bluetooth, BLE`
-  `Serial.printf("This is ESP32 chip with %d CPU cores, WiFi%s%s, ",`
-          `chip_info.cores,`
-          `(chip_info.features & CHIP_FEATURE_BT) ? "/BT" : "",`
-          `(chip_info.features & CHIP_FEATURE_BLE) ? "/BLE" : "");`
+  // Print basic chip features: core count, WiFi, Bluetooth, BLE
+  Serial.printf("This is ESP32 chip with %d CPU cores, WiFi%s%s, ",
+          chip_info.cores,
+          (chip_info.features & CHIP_FEATURE_BT) ? "/BT" : "",
+          (chip_info.features & CHIP_FEATURE_BLE) ? "/BLE" : "");
 
-  `// Print silicon revision`
-  `Serial.printf("silicon revision %d, ", chip_info.revision);`
+  // Print silicon revision
+  Serial.printf("silicon revision %d, ", chip_info.revision);
 
-  `// Print flash size and type (embedded or external)`
-  `Serial.printf("%dMB %s flash\n", ESP.getFlashChipSize() / (1024 * 1024),`
-          `(chip_info.features & CHIP_FEATURE_EMB_FLASH) ? "embedded" : "external");`
+  // Print flash size and type (embedded or external)
+  Serial.printf("%dMB %s flash\n", ESP.getFlashChipSize() / (1024 * 1024),
+          (chip_info.features & CHIP_FEATURE_EMB_FLASH) ? "embedded" : "external");
 
-  `// Print minimum free heap size (useful for memory debugging)`
-  `Serial.printf("Minimum free heap size: %d bytes\n", ESP.getMinFreeHeap());`
+  // Print minimum free heap size (useful for memory debugging)
+  Serial.printf("Minimum free heap size: %d bytes\n", ESP.getMinFreeHeap());
 
   // Print additional chip and environment details
   Serial.printf("Chip Model: %s\n", ESP.getChipModel());
