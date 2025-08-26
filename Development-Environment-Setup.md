@@ -41,9 +41,9 @@ You should see the PlatformIO icon (an alien head) appear in the VS Code sidebar
 Click the icon to access PlatformIO features like project management, library installation, and device uploading.
 
 # 4. Verify Your Setup
-Open the integrated terminal from "Quick Access > Miscellaneous > New Terminal".
-Type pio --version and press Enter. You should see the PlatformIO version number.
-If you see an error, try restarting VS Code.
+* Open the integrated terminal from "Quick Access > Miscellaneous > New Terminal".
+* Type pio --version and press Enter. You should see the PlatformIO version number.
+* If you see an error, try restarting VS Code.
 
 <img height="500" alt="Screenshot 2025-08-26 200944" src="https://github.com/user-attachments/assets/1d17f4b4-9d71-48e5-993e-7dee461f3d94" />
 
