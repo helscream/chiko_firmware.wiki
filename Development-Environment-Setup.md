@@ -13,7 +13,8 @@ Visual Studio Code (VS Code) is a free, powerful code editor available on Window
 
 During installation, you may be given the option to add VS Code to your system PATH; this is recommended.
 You can also choose to associate VS Code with supported file types.
-2. Explore Key Features of VS Code
+
+# 2. Explore Key Features of VS Code
 Before moving on, here are some important features of VS Code that will help you during development:
 
 Integrated Terminal: Access a command-line terminal directly inside VS Code with `Ctrl + ``.
@@ -22,16 +23,17 @@ Intelligent Code Completion: VS Code provides smart code completion, syntax high
 Source Control Integration: Built-in Git support makes it easy to manage your code repositories.
 Debugging Tools: Powerful debugging capabilities for various languages and platforms.
 Customizable Interface: Themes, icon sets, and layout adjustments to suit your preferences.
-3. Install PlatformIO Extension
+
+# 3. Install PlatformIO Extension
 PlatformIO is an extension for VS Code that simplifies embedded systems development, including firmware for microcontrollers.
 
 Steps:
 
-Open VS Code.
-Go to the Extensions view by clicking the square icon on the sidebar or pressing Ctrl+Shift+X.
-In the search bar, type PlatformIO IDE.
-Click the Install button next to the "PlatformIO IDE" extension by PlatformIO.
-Wait for the installation to complete. PlatformIO will set up its core components automatically.
+* Open VS Code.
+* Go to the Extensions view by clicking the square icon on the sidebar or pressing Ctrl+Shift+X.
+* In the search bar, type PlatformIO IDE.
+* Click the Install button next to the "PlatformIO IDE" extension by PlatformIO.
+* Wait for the installation to complete. PlatformIO will set up its core components automatically.
 After Installation:
 
 You should see the PlatformIO icon (an alien head) appear in the VS Code sidebar.
