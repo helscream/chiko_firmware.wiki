@@ -2,19 +2,60 @@
 
 # ESP32 Chip Info Tutorial Sketch
 
-This tutorial demonstrates how to retrieve and display detailed ESP32 chip information using the Arduino framework. The sketch prints out various hardware and firmware details to the serial monitor, then runs a simple spinner animation to show the program is running.
 
-## What This Sketch Does
+Let's try something very basic:
+
+This example is useful for:
+- Verifying your ESP32 board and development environment are working.
+- Understanding how to use serial output for debugging and status display.
+
+Write this code in `scr/main_code/main.cpp` file and run it.
+```cpp
+#include <Arduino.h>            // Core Arduino functions
+
+// These comments are not important for the code. You can skip these if you want.
+// The setup() function runs once at startup. It initializes serial communication
+// and prints detailed information about the ESP32 chip and environment.
+void setup() {
+  // Initialize serial communication at 115200 baud rate for debugging output
+  Serial.begin(115200);
+  Serial.println("Hello Chiko"); // Greeting message
+  delay(1000); // Wait for serial monitor to connect
+}
+
+// The loop() function runs repeatedly after setup().
+// Here, it displays a simple spinner animation in the serial monitor
+// by cycling through four characters. This demonstrates how to use
+// carriage return (\r) to overwrite the same line in the serial output.
+void loop() {
+  // Print spinner animation to indicate the program is running
+  Serial.print("\r-");   // Print '-' and return to line start
+  delay(500);            // Wait 500 ms
+  Serial.print("\r\\");  // Print '\' (escaped) and return
+  delay(500);
+  Serial.print("\r|");   // Print '|' and return
+  delay(500);
+  Serial.print("\r/");   // Print '/' and return
+  delay(500);
+  // The animation repeats indefinitely
+}
+```
+**Run the code:**
+
+<img  height="500" alt="Screenshot 2025-08-27 000048" src="https://github.com/user-attachments/assets/82ef2dfc-7564-4e5d-83db-73b8f7bf35f7" />
+
+**Monitor using `Serial Terminal`**
+
+<img  height="500" alt="Screenshot 2025-08-27 000025" src="https://github.com/user-attachments/assets/80e534be-06be-4e9a-ac93-b088434983e6" />
+
+## Print Chip Information
 
 - Initializes serial communication at 115200 baud for debugging output.
 - Retrieves and prints ESP32 chip details: core count, features (WiFi, Bluetooth, BLE), silicon revision, flash size/type, and memory info.
 - Prints additional environment details: chip model, revision, SDK/core version, CPU frequency, flash chip speed/mode, sketch size, and MD5 hash.
 - Demonstrates a simple spinner animation in the main loop using carriage return (`\r`) to overwrite the same line in the serial monitor.
 
-This example is useful for:
-- Verifying your ESP32 board and development environment are working.
-- Learning how to access ESP32 hardware information in code.
-- Understanding how to use serial output for debugging and status display.
+
 
 ---
 
@@ -94,3 +135,7 @@ void loop() {
   // The animation repeats indefinitely
 }
 ```
+
+<img height="500" alt="Screenshot 2025-08-26 233915" src="https://github.com/user-attachments/assets/91fb0e69-f8e5-47f9-a3be-f7b2111985b9" />
+
+
