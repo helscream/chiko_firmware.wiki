@@ -1,4 +1,4 @@
-This page provides a step-by-step guide to setting up your development environment for working with the chiko_firmware project. It covers installing Visual Studio Code (VS Code), an overview of its key features, and instructions for installing the PlatformIO extension.
+![alt](url)This page provides a step-by-step guide to setting up your development environment for working with the chiko_firmware project. It covers installing Visual Studio Code (VS Code), an overview of its key features, and instructions for installing the PlatformIO extension.
 
 # 1. Install Visual Studio Code
 Visual Studio Code (VS Code) is a free, powerful code editor available on Windows, macOS, and Linux.
@@ -17,15 +17,16 @@ You can also choose to associate VS Code with supported file types.
 # 2. Explore Key Features of VS Code
 Before moving on, here are some important features of VS Code that will help you during development:
 
-Integrated Terminal: Access a command-line terminal directly inside VS Code with `Ctrl + ``.
-Extensions Marketplace: Access thousands of extensions to enhance your workflow.
-Intelligent Code Completion: VS Code provides smart code completion, syntax highlighting, and error checking.
-Source Control Integration: Built-in Git support makes it easy to manage your code repositories.
-Debugging Tools: Powerful debugging capabilities for various languages and platforms.
-Customizable Interface: Themes, icon sets, and layout adjustments to suit your preferences.
+
+<img width="2560" height="1356" alt="Labeled_VSCODE_UI" src="https://github.com/user-attachments/assets/3b387456-9f74-4a0a-8d1d-5474f6a2b5ed" />
+
+
 
 # 3. Install PlatformIO Extension
 PlatformIO is an extension for VS Code that simplifies embedded systems development, including firmware for microcontrollers.
+
+
+<img width="2560" height="1356" alt="Screenshot 2025-08-26 200652" src="https://github.com/user-attachments/assets/5c7720af-2f7d-4964-b0f5-1d0aaf84f6f5" />
 
 Steps:
 
@@ -38,11 +39,16 @@ After Installation:
 
 You should see the PlatformIO icon (an alien head) appear in the VS Code sidebar.
 Click the icon to access PlatformIO features like project management, library installation, and device uploading.
-4. Verify Your Setup
+
+# 4. Verify Your Setup
 Open the integrated terminal in VS Code (Ctrl+`).
 Type pio --version and press Enter. You should see the PlatformIO version number.
 If you see an error, try restarting VS Code.
-5. Next Steps
+
+<img width="2560" height="1356" alt="Screenshot 2025-08-26 200944" src="https://github.com/user-attachments/assets/1d17f4b4-9d71-48e5-993e-7dee461f3d94" />
+
+
+# 5. Next Steps
 Clone the chiko_firmware repository or open your project folder in VS Code.
 Use PlatformIO's project tasks to build, upload, and monitor your firmware.
 If you encounter any issues, check the [PlatformIO Documentation](https://docs.platformio.org/) or ask for help in the project's discussions.
