@@ -47,8 +47,7 @@ Click the icon to access PlatformIO features like project management, library in
 <img height="500" alt="Screenshot 2025-08-26 200944" src="https://github.com/user-attachments/assets/1d17f4b4-9d71-48e5-993e-7dee461f3d94" />
 
 
-# 5. Next Steps
-Clone the chiko_firmware repository 
+# 5. Clone the chiko_firmware repository 
 * Open the Command Palette (Ctrl+Shift+P or F1).
 * Type `Git: Clone` and select it.
 * When prompted, paste the repository URL:
@@ -57,4 +56,17 @@ Clone the chiko_firmware repository
 * Wait for VS Code to finish cloning. When prompted, open the cloned repository.
 * Click on the PlatformIO icon to open its dashboard.
 
+# 6. Test build an example
+* Select an example from the project envoirnments.
+* Click on Build and wait for the compilation to complete. Depending upon your computer, this might take long.
+
+<img height="500" alt="Screenshot 2025-08-26 204004" src="https://github.com/user-attachments/assets/81ec8740-c01b-4f61-837d-69e896567943" />
+If all goes well and you see a message like this:
+
+Environment             Status    Duration
+----------------------  --------  ------------
+Example_XboxController  SUCCESS   00:04:59.495
+
 You are now ready to start developing with chiko_firmware!
+<img  height="500" alt="Screenshot 2025-08-26 204519" src="https://github.com/user-attachments/assets/7847d90f-185c-4479-8cdb-da341e796ead" />
+<img height="500" alt="Screenshot 2025-08-26 205344" src="https://github.com/user-attachments/assets/9ea6c0e6-9b7f-4205-9219-81da0c5f6960" />
