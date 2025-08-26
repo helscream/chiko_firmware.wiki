@@ -18,7 +18,7 @@ You can also choose to associate VS Code with supported file types.
 Before moving on, here are some important features of VS Code that will help you during development:
 
 
-<img width="2560" height="1356" alt="Labeled_VSCODE_UI" src="https://github.com/user-attachments/assets/3b387456-9f74-4a0a-8d1d-5474f6a2b5ed" />
+<img height="300" alt="Labeled_VSCODE_UI" src="https://github.com/user-attachments/assets/3b387456-9f74-4a0a-8d1d-5474f6a2b5ed" />
 
 
 
@@ -45,7 +45,7 @@ Open the integrated terminal in VS Code (Ctrl+`).
 Type pio --version and press Enter. You should see the PlatformIO version number.
 If you see an error, try restarting VS Code.
 
-<img width="2560" height="1356" alt="Screenshot 2025-08-26 200944" src="https://github.com/user-attachments/assets/1d17f4b4-9d71-48e5-993e-7dee461f3d94" />
+<img height="300" alt="Screenshot 2025-08-26 200944" src="https://github.com/user-attachments/assets/1d17f4b4-9d71-48e5-993e-7dee461f3d94" />
 
 
 # 5. Next Steps
