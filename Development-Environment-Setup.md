@@ -3,13 +3,13 @@ This page provides a step-by-step guide to setting up your development environme
 # 1. Install Visual Studio Code
 Visual Studio Code (VS Code) is a free, powerful code editor available on Windows, macOS, and Linux.
 
-## Steps:
+**Steps:**
 
 * Go to the [Official VS Code Download Page](https://code.visualstudio.com/Download).
 * Download the installer for your operating system.
 * Run the installer and follow the on-screen instructions.
 
-### Tips:
+**Tips:**
 
 During installation, you may be given the option to add VS Code to your system PATH; this is recommended.
 You can also choose to associate VS Code with supported file types.
