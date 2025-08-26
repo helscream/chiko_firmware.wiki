@@ -18,17 +18,16 @@ This example is useful for:
 
 ---
 
+
 Below is the full sketch with inline comments explaining each section:
 
-'// This sketch demonstrates how to retrieve and display detailed ESP32 chip information
+```cpp
+// This sketch demonstrates how to retrieve and display detailed ESP32 chip information
 // using the Arduino framework. It prints out various hardware and firmware details
 // to the serial monitor, and then runs a simple spinner animation in the main loop.
 
-
 #include <Arduino.h>            // Core Arduino functions
 #include <esp_chip_info.h>      // ESP32 chip information structure and function
-
-
 
 // The setup() function runs once at startup. It initializes serial communication
 // and prints detailed information about the ESP32 chip and environment.
@@ -93,4 +92,5 @@ void loop() {
   Serial.print("\r/");   // Print '/' and return
   delay(500);
   // The animation repeats indefinitely
-}'
+}
+```
