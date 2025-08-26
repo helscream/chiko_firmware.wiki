@@ -25,9 +25,6 @@ Before moving on, here are some important features of VS Code that will help you
 # 3. Install PlatformIO Extension
 PlatformIO is an extension for VS Code that simplifies embedded systems development, including firmware for microcontrollers.
 
-
-<img height="500" alt="Screenshot 2025-08-26 200652" src="https://github.com/user-attachments/assets/5c7720af-2f7d-4964-b0f5-1d0aaf84f6f5" />
-
 Steps:
 
 * Open VS Code.
@@ -39,6 +36,8 @@ After Installation:
 
 You should see the PlatformIO icon (an alien head) appear in the VS Code sidebar.
 Click the icon to access PlatformIO features like project management, library installation, and device uploading.
+
+<img height="500" alt="Screenshot 2025-08-26 200652" src="https://github.com/user-attachments/assets/5c7720af-2f7d-4964-b0f5-1d0aaf84f6f5" />
 
 # 4. Verify Your Setup
 * Open the integrated terminal from "Quick Access > Miscellaneous > New Terminal".
