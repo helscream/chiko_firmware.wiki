@@ -26,7 +26,7 @@ Before moving on, here are some important features of VS Code that will help you
 PlatformIO is an extension for VS Code that simplifies embedded systems development, including firmware for microcontrollers.
 
 
-<img width="2560" height="1356" alt="Screenshot 2025-08-26 200652" src="https://github.com/user-attachments/assets/5c7720af-2f7d-4964-b0f5-1d0aaf84f6f5" />
+<img height="300" alt="Screenshot 2025-08-26 200652" src="https://github.com/user-attachments/assets/5c7720af-2f7d-4964-b0f5-1d0aaf84f6f5" />
 
 Steps:
 
