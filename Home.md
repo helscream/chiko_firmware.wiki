@@ -3,17 +3,6 @@
 
 This wiki provides documentation, guides, and resources for the [ChikoBot firmware](https://github.com/helscream/chiko_firmware), an open-source project for the ESP32-based ChikoBot robot platform.
 
----
-
-## About the Project
-
-ChikoBot firmware is designed to control and extend the capabilities of ChikoBot, a modular robot based on the ESP32 microcontroller. The firmware includes:
-- Modular code for robot control, sensors, and peripherals
-- BLE gamepad client for Xbox and other controllers
-- OLED face/eye animation with U8g2
-- Accelerometer (BMA250) support
-- Multiple test and example programs
-- PlatformIO-based build system for easy development
 
 ---
 
