@@ -11,6 +11,7 @@
 ### Firmware Documentation
 - ### [📂 Firmware Structure](https://github.com/helscream/chiko_firmware/wiki/Firmware-Basic-Structure)
 - ### [📝 Tutorial](https://github.com/helscream/chiko_firmware/wiki/Firmware-Tutorial)
-	- ### [Chip Information & Serial Logging](https://github.com/helscream/chiko_firmware/wiki/Firmware-Tutorial#esp32-chip-info-tutorial-sketch)
-
+	- ### [[Tutorial] Chip Information & Serial Logging](https://github.com/helscream/chiko_firmware/wiki/Firmware-Tutorial#esp32-chip-info-tutorial-
+sketch)
+	- ### [[Tutorial] Adding Two Numbers Using Serial Monitor](https://github.com/helscream/chiko_firmware/wiki/%5BTutorial%5D-Number-Addition-Through-Serial-Terminal)
 ---
